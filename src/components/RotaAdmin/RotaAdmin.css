@@ -1,0 +1,40 @@
+.admin-bloqueado-page {
+  min-height: 100vh;
+  background: #f4f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  padding: 24px;
+}
+
+.admin-bloqueado-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border: 1px solid #dce3ea;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(31, 41, 51, 0.08);
+  padding: 28px;
+  text-align: center;
+}
+
+.admin-bloqueado-card h1 {
+  margin: 0 0 10px;
+  color: #1f2933;
+}
+
+.admin-bloqueado-card p {
+  margin: 0 0 22px;
+  color: #607083;
+}
+
+.admin-bloqueado-card button {
+  border: 0;
+  border-radius: 8px;
+  background: #1f2933;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 12px 18px;
+}

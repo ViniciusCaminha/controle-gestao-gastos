@@ -1,0 +1,183 @@
+.semanal-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #242424;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+.semanal-container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.semanal-header {
+  margin-bottom: 32px;
+  color: white;
+}
+
+.semanal-header h1 {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.semanal-header p {
+  color: #bfbfbf;
+  margin-bottom: 16px;
+}
+
+.semana-navegacao {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.semana-navegacao button {
+  height: 36px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 8px;
+  background: #444;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.semana-navegacao button:hover:not(.btn-desabilitado) {
+  background: #555;
+}
+
+.btn-desabilitado {
+  opacity: 0.4;
+  cursor: not-allowed !important;
+}
+
+.semana-periodo {
+  font-size: 15px;
+  color: #a0c4ff;
+  font-weight: bold;
+}
+
+.sem-dados {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  margin: 32px 0;
+}
+
+.sem-info {
+  color: #666 !important;
+  font-size: 24px !important;
+}
+
+.semanal-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.semanal-card {
+  padding: 28px;
+  border-radius: 18px;
+  color: white;
+}
+
+.semanal-card h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.semanal-card span {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.entrada {
+  background: #1f7a3d;
+}
+
+.saida {
+  background: #b33939;
+}
+
+.saldo {
+  background: #0047d8;
+}
+
+.semanal-infos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.info-box {
+  background: #323232;
+  border-radius: 18px;
+  padding: 28px;
+  color: white;
+}
+
+.info-box h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.info-box span {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  color: #4da3ff;
+  margin-bottom: 10px;
+}
+
+.info-box p {
+  color: #bfbfbf;
+}
+
+.semanal-ia {
+  margin-top: 24px;
+  background: #323232;
+  border-radius: 18px;
+  padding: 24px;
+  color: white;
+}
+
+.semanal-ia h2 {
+  margin-bottom: 12px;
+}
+
+.semanal-ia p {
+  color: #d7d7d7;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.semanal-ia button {
+  margin-top: 16px;
+  height: 42px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0047d8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.voltar-button {
+  margin-top: 24px;
+  width: 180px;
+  height: 46px;
+  border: none;
+  border-radius: 10px;
+  background: #555;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
